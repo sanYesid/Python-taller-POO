@@ -1,4 +1,4 @@
-#CODIGO CINE
+#CODIGO CINee
 
 class Asiento:
     def __init__(self, numero):
@@ -397,5 +397,6 @@ while True:
         print(" Acceso PERMITIDO")
     else:
         print(" Acceso DENEGADO")
+
 
 
